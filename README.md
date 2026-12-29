@@ -1,5 +1,12 @@
 # DM0 - E-Learning Platform
 
+## Screenshots
+
+![Home screen](screenshots/home.png)
+
+![Mobile view](screenshots/mobile.png)
+
+
 A modern e-learning platform built with Next.js, Firebase, and Tailwind CSS.
 
 ## 🚀 Deployment
